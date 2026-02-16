@@ -13,7 +13,7 @@ importers:
         version: 14.25.1
       dotenv:
         specifier: ^17.2.3
-        version: 17.2.3
+        version: 17.3.1
       ms:
         specifier: ^2.1.3
         version: 2.1.3
@@ -84,8 +84,8 @@ packages:
     resolution: {integrity: sha512-2l0gsPOLPs5t6GFZfQZKnL1OJNYFcuC/ETWsW4VtKVD/tg4ICa9x+jb9bkPffkMdRpRpuUaO/fKkHCBeiCKh8g==}
     engines: {node: '>=18'}
 
-  dotenv@17.2.3:
-    resolution: {integrity: sha512-JVUnt+DUIzu87TABbhPmNfVdBDt18BLOWjMUFJMSi/Qqg7NTYtabbvSNJGOJ7afbRuv9D/lngizHtP7QyLQ+9w==}
+  dotenv@17.3.1:
+    resolution: {integrity: sha512-IO8C/dzEb6O3F9/twg6ZLXz164a2fhTnEWb95H23Dm4OuN+92NmEAlTrupP9VW6Jm3sO26tQlqyvyi4CsnY9GA==}
     engines: {node: '>=12'}
 
   fast-deep-equal@3.1.3:
@@ -221,7 +221,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  dotenv@17.2.3: {}
+  dotenv@17.3.1: {}
 
   fast-deep-equal@3.1.3: {}
 
